@@ -4,9 +4,11 @@ Aquí iré escribiendo lo que se debe de hacer del proyecto y quién lo está ha
 Liga con los documentos de diseño [aquí](https://drive.google.com/drive/folders/0B0OWdasajXhFTEFiNUgtUzNHRkU).
 
 
-1. Movimiento de la serpiente
+1. Movimiento de la serpiente (Rodrigo)
 
      El problema principal no es en el movimiento de la cabeza sino que el resto del cuerpo lo siga correctamente, sobre todo cuando la serpiente gira. Buscar lo que son las corrutinas en Unity (cómo se declaran, qué es el yield y cómo funciona) y la función StartCourtine().
+
+     La otra opción es con las mismas corutinas usar el WaitForSeconds para que el movimiento sea cada X cantidad de tiempo y así la posición de una parte del cuerpo se iguala a la posición de la parte que le sigue. Creo esta es la forma más fácil, pero se requiere que la cabeza funcione igual o se pueda sincronizar de otra manera. Esto también haría muy lento a la hora de jugar el juego.
 
 1. Generación de la comida
 
