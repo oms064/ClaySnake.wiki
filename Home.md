@@ -16,7 +16,7 @@ Liga con los documentos de diseño [aquí](https://drive.google.com/drive/folder
 
 1. Crecimiento de la serpiente
 
-     Si se tiene bien definido el movimiento de la serpiente, el crecimiento es sólo agregar un objeto al final de la fila con sus respectivas referencias. Esto está muy ligado con el movimiento de la serpiente.
+     Si se tiene bien definido el movimiento de la serpiente, el crecimiento es sólo agregar un objeto al final de la fila con sus respectivas referencias. Existe un detalle, y es que esta parte del cuerpo se genera después de que la última parte del cuerpo haya pasado por el lugar donde estaba originalmente la comida. Esto está muy ligado con el movimiento de la serpiente.
 
 1. Muerte de la serpiente
      Es muy sencillo. Buscar OnCollisionEnter()
