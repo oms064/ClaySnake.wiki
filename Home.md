@@ -18,8 +18,17 @@ Liga con los documentos de diseño [aquí](https://drive.google.com/drive/folder
 
      Si se tiene bien definido el movimiento de la serpiente, el crecimiento es sólo agregar un objeto al final de la fila con sus respectivas referencias. Existe un detalle, y es que esta parte del cuerpo se genera después de que la última parte del cuerpo haya pasado por el lugar donde estaba originalmente la comida. Esto está muy ligado con el movimiento de la serpiente.
 
+    EXTRA: Que la nueva parte de la serpiente se genere con un color diferente. Buscar Renderer.material.Color o MeshRenderer.Material.Color
+
+
 1. Muerte de la serpiente
+
      Es muy sencillo. Buscar OnCollisionEnter()
 
-Hasta ahora este será el alcance del proyecto para tener un demo jugable.
+1. Menú de inicio
+    
+    No es indispensable pero es importante, necesitamos saber usar la UI de unity.
+    
+    Videos: https://unity3d.com/es/learn/tutorials/topics/user-interface-ui
 
+Hasta ahora este será el alcance del proyecto para tener un demo jugable.
