@@ -12,7 +12,7 @@ Liga con los documentos de diseño [aquí](https://drive.google.com/drive/folder
 
 1. Generación de la comida
 
-     Se puede usar la función Instance para generar la comida; sin embargo esta función es muy cara computacionalmente entonces lo mejor sería tener una sola instancia de comida y cada vez que la serpiente lo alcance sólo cambie a una posición válida. Buscar la función OnTriggerEnter() y  UnityEngine.Random.Range()
+     Se puede usar la función Instance para generar la comida; sin embargo esta función es muy cara computacionalmente entonces lo mejor sería tener una sola instancia de comida y cada vez que la serpiente lo alcance sólo cambie a una posición válida. Buscar la función OnTriggerEnter() y  UnityEngine.Random.Range(). También se requiere saber sobre RigidBody.
 
 1. Crecimiento de la serpiente
 
@@ -23,7 +23,7 @@ Liga con los documentos de diseño [aquí](https://drive.google.com/drive/folder
 
 1. Muerte de la serpiente
 
-     Es muy sencillo. Buscar OnCollisionEnter(), también se podría con OnTriggerExit()
+     Es muy sencillo. Buscar OnCollisionEnter(), también se podría con OnTriggerExit().  También se requiere saber sobre RigidBody.
 
 1. Menú de inicio
     
