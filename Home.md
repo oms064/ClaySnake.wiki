@@ -23,7 +23,7 @@ Liga con los documentos de diseño [aquí](https://drive.google.com/drive/folder
 
 1. Muerte de la serpiente
 
-     Es muy sencillo. Buscar OnCollisionEnter()
+     Es muy sencillo. Buscar OnCollisionEnter(), también se podría con OnTriggerExit()
 
 1. Menú de inicio
     
