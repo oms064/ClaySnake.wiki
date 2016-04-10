@@ -23,7 +23,9 @@ Liga con los documentos de diseño [aquí](https://drive.google.com/drive/folder
 
 1. Muerte de la serpiente
 
-     Es muy sencillo. Buscar OnCollisionEnter(), también se podría con OnTriggerExit().  También se requiere saber sobre RigidBody.
+     La serpiente muere cuando choca con otro objeto, en este caso puede ser ella misma o una pared, cuando se muere la serpient regresa a su posición inicial. Buscar OnCollisionEnter().  También se requiere saber sobre RigidBody.
+
+     EXTRA: Idealmente debería abrirse un menú para preguntar el jugador si desea intentar de nuevo en lugar de reiniciar automáticamente. Buscar sobre la UI de Unity, qué es un canvas, qué es un textbox y qué es un botón y cómo se utilizan con los scripts.
 
 1. Menú de inicio
     
